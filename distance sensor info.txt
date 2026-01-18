@@ -1,0 +1,12 @@
+
+Order of pins:
+
+VIN
+GND
+SCL
+SDA
+GPI01
+XSHUT
+
+
+

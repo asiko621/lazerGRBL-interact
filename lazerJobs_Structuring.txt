@@ -1,0 +1,27 @@
+filePath = ""          
+imageSizeX = 0
+imageSizeY = 0
+Resize = "Sharp"
+brightness = 0
+contrast = 0
+white_clip = 0
+blackAndWhite = False
+conversionType = "Line To Line Tracing"
+Spot_Removal = 0
+Smoothing = 0
+Optimize = 0
+Downsampling = 0
+Adaptive_Quality = False
+Optimize_Travel = False
+Filling = "Diagonal"
+Filling_Quality = 0
+Border_Speed = 0
+Filling_Speed = 0
+Lazer_Mode = "Dynamic Power"
+S_Min = 0
+S_Max = 0
+Size_Width = 0
+Size_Height = 0
+Offset_X = 0
+Offset_Y = 0
+NEXT JOB
